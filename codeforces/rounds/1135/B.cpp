@@ -17,7 +17,7 @@ void solve(){
 	if(b > a)swap(a,b);
 	a = min(a+k,n);
 	b = max(b-k,0LL);
-	cout << a*(a+1)/2 + b*(b+1)/2 + 1 << endl;
+	cout << a*(a+1)/2 + b*(b+1)/2 << endl;
 }
 
 int main() {
